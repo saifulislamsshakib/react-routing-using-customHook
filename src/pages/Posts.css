@@ -1,0 +1,40 @@
+.Post-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.Post-container h2 {
+  text-align: center;
+  color: #333;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.Post-container ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.Post-container li {
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border-left: 5px solid #007bff;
+  font-size: 1.1em;
+  color: #444;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  line-height: 1.4;
+}
+.Post-container li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background-color: #eaf4ff;
+  cursor: pointer;
+}

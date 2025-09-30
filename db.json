@@ -1,0 +1,19 @@
+{
+  "studentList": [
+    {
+      "id": "1758702004816",
+      "name": "Mohasin",
+      "present": false
+    },
+    {
+      "name": "Rezaul Akib",
+      "present": true,
+      "id": "1758702239967"
+    },
+    {
+      "id": "1758959744548",
+      "name": "Mahmudul",
+      "present": true
+    }
+  ]
+}
